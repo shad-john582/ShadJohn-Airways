@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy-950: #050C1B;
+  --color-navy-900: #0A162E;
+  --color-navy-800: #0F2042;
+  --color-royal-800: #163670;
+  --color-royal-700: #1E468C;
+  --color-gold-300: #F2DF99;
+  --color-gold-400: #E5C975;
+  --color-gold-500: #D4AF37;
+  --color-gold-600: #B8922A;
+  --color-silver-200: #E2E8F0;
+  --color-silver-300: #CBD5E1;
+  --color-silver-400: #94A3B8;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #050C1B;
+    color: #F8FAFC;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Custom refined scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #050C1B;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(212, 175, 55, 0.28);
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(212, 175, 55, 0.5);
+  }
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+}
+
+/* Luxury surface helpers */
+.glass-navy {
+  background: rgba(10, 22, 46, 0.72);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.glass-light {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(10, 22, 46, 0.08);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #F5E6B3 0%, #D4AF37 52%, #B8922A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gold-gradient-btn {
+  background: linear-gradient(135deg, #E7CB73 0%, #D4AF37 55%, #BC9326 100%);
+  color: #050C1B;
+  box-shadow: 0 10px 30px -8px rgba(212, 175, 55, 0.45);
+}
+
+.gold-gradient-btn:hover {
+  background: linear-gradient(135deg, #F2DC91 0%, #DFBA43 55%, #C89E2E 100%);
+  box-shadow: 0 14px 36px -8px rgba(212, 175, 55, 0.6);
+}
+
+.hairline-gold {
+  border-color: rgba(212, 175, 55, 0.28);
+}
